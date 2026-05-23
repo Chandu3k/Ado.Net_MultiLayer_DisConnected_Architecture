@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="Ado.Net_MultiLayer_4Databases/Ado.Net_MultiLayer_4Databases.csproj" />
+  </Folder>
+  <Folder Name="/Library/">
+    <Project Path="Ado.Net_BussinessEntites/Ado.Net_BussinessEntites.csproj" />
+    <Project Path="Ado.Net_DBConnectivity/Ado.Net_DBConnectivity.csproj" />
+    <Project Path="Ado.Net_Repository/Ado.Net_Repository.csproj" />
+    <Project Path="Ado.Net_Services/Ado.Net_Services.csproj" />
+  </Folder>
+  <Folder Name="/Test_Cases/" />
+</Solution>
